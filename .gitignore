@@ -1,0 +1,9 @@
+.DS_Store
+.venv/
+__pycache__/
+.pytest_cache/
+progress/
+.claude/settings.local.json
+data/real/*
+!data/real/nobel/
+.env

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MT coding course</title>
+<script>
+try {
+  var t = localStorage.getItem("theme");
+  if (t !== "dark" && t !== "light") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  document.documentElement.dataset.theme = t;
+} catch (e) { /* no storage: stay light */ }
+</script>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="split">
+  <section id="lesson">
+    <div id="progress" role="progressbar" aria-label="Progress in this lesson" hidden>
+      <div id="progress-fill"></div>
+      <span id="progress-text"></span>
+    </div>
+    <main>
+      <div id="items"></div>
+      <div id="input"></div>
+    </main>
+  </section>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

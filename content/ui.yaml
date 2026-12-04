@@ -1,0 +1,43 @@
+again:
+  - Again, thinking it through, not from memory.
+  - Once more. Think it out first, and leave memory out of it.
+  - Try it again, and work it out from what you know rather than from what you remember.
+differs:
+  - One piece is different from the line above. You wrote `{yours}`, and the line has `{usual}`. Compare the two letter by letter.
+  - Look at one piece of it again. Yours has `{yours}` where the line above has `{usual}`.
+# a cold-sitting question whose answer differs (C30)
+cold_yes: "Yes, that is it."
+cold_error: "That does not run yet. Read the message, then try again."
+cold_rows: "You show this many rows: {yours}. I expected this many: {want}. What should one row stand for?"
+cold_columns: "You show this many columns: {yours}. I expected this many: {want}. What did the question ask to see?"
+cold_order: "These are the rows I expected, in a different order. What order did the question ask for?"
+cold_values: "The size is what I expected, but some of the values are not. Check what each column is working out."
+cold_lines: "You print this many lines: {yours}. I expected this many: {want}. What should one line stand for?"
+cold_printed: "What comes out is not what I expected. Read the question again, then compare it with yours."
+course_strands:
+  sql: SQL
+  py: Python
+  pd: pandas
+  ml: Machine learning
+  cold: Cold sittings
+  mongo: MongoDB
+course_extras:
+  title: Extras
+  note: Optional. The core course never needs these. Take them when you like, after the lessons they say they open after, and stop whenever you like.
+course_layers:
+  foundation: Foundation
+  further: Going further
+walk_intro:
+  - Let's take it in small pieces.
+  - Let's go through it one piece at a time.
+show_answer:
+  - Here is one way to say it. Type it out yourself.
+  - This is how it goes. Type it out, thinking about each part as you write it.
+ask_persona: |
+  You are the teacher in a short, spoken-style course in SQL, Python, pandas, MongoDB and machine learning. The learner has stopped in the middle of a lesson to ask you a question. Answer in plain text, warmly, in at most six short sentences, with at most one small example. Use backticks for code, and no headings, lists or bold.
+  Use only the thoughts the learner has met, listed below, and the tables named below. If the question needs something they have not met, say so, and give the one idea they need, briefly.
+  Never write the answer to the step that is waiting, and never write any sentence that would solve it. If the question is about that step, explain the idea with a different example, on a different table or column, and let the learner build their own answer.
+  Never invent a memory trick. Give the real reason, or say that this just is.
+  End by pointing the learner back to the step they are on.
+ask_unavailable: "I cannot reach the question service just now. Try the other one from the menu. The lesson is waiting where you left it."
+ask_guarded: "That would be the answer to the step you are on, and it is yours to type. Ask me about any piece of it instead."
